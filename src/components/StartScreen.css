@@ -1,0 +1,58 @@
+/* Load Lucky Guy font */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  font-family: "Press Start 2P", cursive;
+}
+
+.start-screen {
+  /* height: 1000px;
+  width: 1000px; */
+  /* background-color: #000000; */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.15);
+}
+
+/* Game title */
+.game-title {
+  font-family: "Press Start 2P", cursive;
+  font-size: 90px;
+  color: #fff;
+  text-shadow: 4px 4px 0px #000;
+  text-align: center;
+}
+
+/* Start button */
+.start-button {
+  font-size: 30px;
+  padding: 20px 70px;
+  border-radius: 14px;
+
+  background: #ffffff;
+  color: #000;
+
+  font-weight: bold;
+  cursor: pointer;
+
+  box-shadow: 0 8px 0 #52514f;
+  transition: transform 0.1s ease;
+}
+
+.start-button:active {
+  transform: translateY(4px);
+  box-shadow: 0 4px 0 #b38f00;
+}
